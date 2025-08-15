@@ -47,3 +47,4 @@ C:\Dersler\Staj\Penta\emlak-backend\bin\Debug\net9.0\PentaNest.Emlak.Api\obj\Deb
 C:\Dersler\Staj\Penta\emlak-backend\bin\Debug\net9.0\PentaNest.Emlak.Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
 C:\Dersler\Staj\Penta\emlak-backend\bin\Debug\net9.0\PentaNest.Emlak.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
 C:\Dersler\Staj\Penta\emlak-backend\bin\Debug\net9.0\PentaNest.Emlak.Api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Dersler\Staj\Penta\emlak-backend\obj\Debug\net9.0\emlak-backend.sourcelink.json
